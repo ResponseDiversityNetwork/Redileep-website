@@ -6,13 +6,13 @@ description: "Doctoral candidate vacancies for ReDiLEEP."
 ::: {.page-heading}
 # ![](assets/network-logo/redileep-logo.png){.title-mark alt=""} Vacancies
 
-ReDiLEEP will recruit 13 doctoral candidates into linked response diversity projects.
+ReDiLEEP is recruiting 13 doctoral candidates into linked response diversity projects. Applications are now closed for all positions.
 :::
 
 ::: {.section .text-list}
 ## Recruitment of Doctoral Candidates
 
-Recruitment of doctoral candidates will take place during the second half of 2026. General recruitment information, including general eligibility and employment conditions are here:
+Recruitment of doctoral candidates is underway. Applications have closed for all 13 positions, and selection is in progress. General recruitment information, including eligibility and employment conditions, is here:
 
 [Read the general recruitment information](news/recruitment-information.qmd)
 :::
@@ -38,12 +38,12 @@ Main supervisor: Helmut Hillebrand. Co-supervisor(s): Maren Striebel.
 **DC4, CarU:** How can we measure response diversity at scale across taxa?  
 Host: CarU; PhD-awarding entity: CarU.  
 Main supervisor: Fredric Windsor. Co-supervisor(s): Samuel Ross.  
-[Apply via EURAXESS](https://euraxess.ec.europa.eu/jobs/475964){.btn-inline}
+[Applications closed]{.status-closed}
 
 **DC5, CarU:** Do biotic interactions homogenise responses and reduce response diversity?  
 Host: CarU; PhD-awarding entity: CarU.  
 Main supervisor: Fredric Windsor. Co-supervisor(s): Giulia Ghedini; Tad Dallas.  
-[Apply via EURAXESS](https://euraxess.ec.europa.eu/jobs/475966){.btn-inline}
+[Applications closed]{.status-closed}
 
 **DC6, UNamur:** A general theory of response diversity effects on stability and coexistence  
 Host: UNamur; PhD-awarding entity: UNamur.  
@@ -58,7 +58,7 @@ Main supervisor: Frederik De Laender. Co-supervisor(s): Owen Petchey.
 **DC8, CSIC:** Disruption of compensatory dynamics under extreme climatic events  
 Host: CSIC; PhD-awarding entity: Universitat de València.  
 Main supervisor: Francesco de Bello. Co-supervisor(s): Alicia Montesinos.  
-[Apply via EURAXESS](https://euraxess.ec.europa.eu/jobs/466532){.btn-inline}
+[Applications closed]{.status-closed}
 
 **DC9, UH:** Boreal forest and tundra plant communities under environmental change  
 Host: UH; PhD-awarding entity: UH.  
